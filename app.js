@@ -11,13 +11,60 @@ import {
 import { getRandomEmoji, DiscordRequest } from './utils.js';
 import { getShuffledOptions, getResult } from './game.js';
 
+
+import { Client, GatewayIntentBits } from 'discord.js';
+
+// Create Discord client
+const client = new Client({
+  intents: [
+    GatewayIntentBits.Guilds,
+    GatewayIntentBits.GuildMessages,
+    GatewayIntentBits.MessageContent
+  ]
+});
+
+// Listen for messages
+client.on('messageCreate', async (message) => {
+
+  // Ignore messages sent by bots
+  if (message.author.bot) return;
+
+  // Check if message contains keyword
+  if (message.content.toLowerCase().includes('reimu')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say reimu????',
+      files: ['https://i.redd.it/u97zim1bcnkb1.png']
+    });
+
+  }
+
+  if (message.content.toLowerCase().includes('trapper')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say the trapper????',
+      files: ['https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/04/collage-maker-30-apr-2023-07-57-am-3950.jpg']
+    });
+
+  }
+
+});
+
+// Log in to Discord
+client.login(process.env.BOT_TOKEN);
+
 // Create an express app
 const app = express();
 // Get port, or default to 3000
 const PORT = process.env.PORT || 3000;
 // To keep track of our active games
 const activeGames = {};
-
 /**
  * Interactions endpoint URL where Discord will send HTTP requests
  * Parse request body and verifies incoming requests using discord-interactions package
@@ -57,6 +104,7 @@ app.post('/interactions', verifyKeyMiddleware(process.env.PUBLIC_KEY), async fun
         },
       });
     }
+
 
     console.error(`unknown command: ${name}`);
     return res.status(400).json({ error: 'unknown command' });

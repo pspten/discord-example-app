@@ -16,7 +16,9 @@
   "author": "Shay DeWael",
   "license": "MIT",
   "dependencies": {
+    "discord-autoresponder": "^1.3.0",
     "discord-interactions": "^4.0.0",
+    "discord.js": "^14.28.1",
     "dotenv": "^16.0.3",
     "express": "^4.18.2"
   },
