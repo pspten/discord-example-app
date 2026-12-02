@@ -36,7 +36,7 @@ client.on('messageCreate', async (message) => {
 
     // Send a message with an image
     await message.channel.send({
-      content: 'oh my god did someone say reimu????',
+      content: 'oh my god did someone say reimu???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
       files: ['https://i.redd.it/u97zim1bcnkb1.png']
     });
 
@@ -48,8 +48,69 @@ client.on('messageCreate', async (message) => {
 
     // Send a message with an image
     await message.channel.send({
-      content: 'oh my god did someone say the trapper????',
+      content: 'oh my god did someone say the trapper???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
       files: ['https://static0.thegamerimages.com/wordpress/wp-content/uploads/2023/04/collage-maker-30-apr-2023-07-57-am-3950.jpg']
+    });
+
+  }
+
+  if (message.content.toLowerCase().includes('otz' || 'otzdarva')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say otz???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.ytimg.com/vi/4eV9Ij7yD7U/maxresdefault.jpg']
+    });
+
+  }
+
+  if (message.content.toLowerCase().includes('odds')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say otz???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.ytimg.com/vi/4eV9Ij7yD7U/maxresdefault.jpg']
+    });
+
+  }
+  
+
+  if (message.content.toLowerCase().includes('marisa')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say marisa???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.redd.it/wzo3rhu9gd551.jpg']
+    });
+
+  }
+
+  if (message.content.toLowerCase().includes('magic')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say magic???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.imgur.com/I4vD5cc.jpeg']
+    });
+
+  }
+
+  if (message.content.toLowerCase().includes('touhou')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'OH MY GOD STOP POSTING ABOUT TOUHOU!!!! <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.imgur.com/GggIJeA.jpeg']
     });
 
   }
