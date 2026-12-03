@@ -115,6 +115,18 @@ client.on('messageCreate', async (message) => {
 
   }
 
+  if (message.content.toLowerCase().includes('epic')) {
+
+    await message.react('1010402059272605696');
+
+    // Send a message with an image
+    await message.channel.send({
+      content: 'oh my god did someone say epic???? <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696> <:tylerpog:1010402059272605696>',
+      files: ['https://i.pinimg.com/236x/63/81/f7/6381f79a64457a594bd5a610a2667d6f.jpg']
+    });
+
+  }
+
 });
 
 // Log in to Discord
